@@ -87,6 +87,6 @@
     "shadowsocks-rust-ssserver": "1.25.0-r1",
     "shadowsocks-rust-ssservice": "1.25.0-r1",
     "shadowsocks-rust-ssurl": "1.25.0-r1",
-    "vmlinux-btf": "6.12.103-r1"
+    "vmlinux-btf": "6.12.118-r1"
   }
 }
