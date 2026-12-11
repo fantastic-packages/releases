@@ -9,7 +9,6 @@ fc2bdfc2e288862baa8af884c156afef3d14c2c962d61b8f1b3ec1e5ac317e28  *luci/luci-app
 9c24b1605d3cc4407d477fc376dd8fff55aef340d34bc7d9b2329cc7717badc7  *luci/luci-app-disks-info-0.6.1-r2.apk
 3a5d5eb63853c6c96104924ec0fc05c9a82a3c7ede640e9c6df01fc9d3bf1ff6  *luci/luci-app-dnsproxy-26.250.33416~c43835f.apk
 9563e99b7955169b3fb12299492033763096081739299252bedc968d1de28c07  *luci/luci-app-fakehttp-25.193.27915~fee47a1.apk
-7d60d9f5cf7514a5e5b1a8f7b4d262b266b92b52a28e56df7e3249511c5da198  *luci/luci-app-fchomo-26.329.37634~faa381e.apk
 773254057997e3f33392fc8a23067c829da669d9a012fdce084452fd5d73c6ce  *luci/luci-app-fchomo-26.343.11511~da8c545.apk
 9aa2d7a46a6fe42e384c3f36a22092fbc09a2de1923bff31ef1d013c903b0db5  *luci/luci-app-interfaces-statistics-0.4.2-r2.apk
 14fa513c021bf9deac353a0fb0c7a68892c2f9617e788a7647d5a69a70ddb0d0  *luci/luci-app-internet-detector-1.7.4-r2.apk
@@ -42,9 +41,7 @@ e10dc7c78a510f64542f5c607bb26d09d478b3ff2d011444964476237b4d98ff  *luci/luci-i18
 70047c68824930d8c96e15b160abca6f1bc4bc4f5339ba82989d32b695077cdc  *luci/luci-i18n-diskman-zh-tw-26.139.04771~c20df1d.apk
 5ba49f92d49a92c7348cf22aac3a3b70dc666c1b79d2137f3f3bf44a7bfc7989  *luci/luci-i18n-disks-info-ru-26.282.71100~e04c124.apk
 4d5aaf4f6a5a9ffccf9fd0a87cb255deb46a47167582f7d6a35a12e5dda63582  *luci/luci-i18n-disks-info-zh-cn-26.282.71100~e04c124.apk
-1814c0b0dbf7da1e64141bb22b152102b6579e9b1c9a9fcee392ac900ec7c7f9  *luci/luci-i18n-fchomo-zh-cn-26.329.37634~faa381e.apk
 fa73ce7407729c18de7334d2f8a401e08f52f411a56049cb8cbc7e4a0a524a2d  *luci/luci-i18n-fchomo-zh-cn-26.343.11511~da8c545.apk
-a44492c63fcc87709744180e18525cb3768d06cf7a1009160409549c9856a944  *luci/luci-i18n-fchomo-zh-tw-26.329.37634~faa381e.apk
 192ef24e85cf3899b82703bf1e73f096a39ff4b603f961200f0ba57020c34fab  *luci/luci-i18n-fchomo-zh-tw-26.343.11511~da8c545.apk
 2d351cb3a1c75a9af4cf7c8d10fa6df8d33565001d1ea66e3301a0e0373f0fd9  *luci/luci-i18n-interfaces-statistics-ru-26.282.69877~7b58ccd.apk
 e80bfee9e23468616f970174aa987bdee3da65693224885582e0fe96f737e35f  *luci/luci-i18n-interfaces-statistics-zh-cn-26.282.69877~7b58ccd.apk
@@ -85,8 +82,8 @@ fadb998ff6484c5c39d171526967e3cbe70870e97f0e21038b4d4fbd46e14ade  *luci/luci-i18
 8d47016809491b5217646c20e97e4c766a90b03d9d621257054499298a039b1c  *luci/luci-i18n-tn-netports-ru-24.354.13116~47097a4.apk
 f7240904de58ac1f7d794ab601fa34d4944503c4efffa9fde657d4da9ff441b1  *luci/luci-i18n-tn-netports-zh-cn-24.354.13116~47097a4.apk
 ca612563f6b45387240dc7cb69f8a3747a23390df1f93d5740c2b464e47613ee  *luci/luci-i18n-tn-netports-zh-tw-24.354.13116~47097a4.apk
-c6af8c4a631fbc7946689b118ffd088b9137da70a6ab97f94326775d2d9e6168  *luci/packages.adb
-01cfb54a0a15ab0b8eade8ffc27b89b2522ef1a73dd7588d28a4dcab9d55679b  *luci/packages.adb.asc
+594cd3b175f011c1b1670a4e5122486d483805aedee618c47107699845206376  *luci/packages.adb
+000171aeebdf0a32235db22225b9f494447c164a79088a50416de6d874e8bc27  *luci/packages.adb.asc
 96a64b18878f7b748ec2966285bb3be3aa5081322bebe902a1df1fbe430c1ade  *packages/Toolkit-0.4.0.2~631954ea-r2.apk
 239544096a290287a8be6d333696db098493b38ca3a6254a8e98cfcbd6ac59cc  *packages/alwaysonline-1.2.1~206292ca-r1.apk
 980c6e7daa1f34a5f205c9c549799495da65738bfed66c224b8aeee3bf1f769e  *packages/clash-speedtest-1.8.8-r1.apk
@@ -94,7 +91,7 @@ fc63f84a4c92c88e8e3a6a70eb8604674e11227f1150937d6d6b6c70cbf27a1f  *packages/dist
 6dbcbcd66c2629deb727bc02596c69d446b7970b417a2a833009b5d5109485a0  *packages/fakehttp-0.9.18-r3.apk
 5e30b07a204459914a89a7a64c9e1022623fc1f944380b81e7aabf9cfed0b5ac  *packages/fantastic-keyring-20241123-r1.apk
 88aead37363180b7b45c173d92ca51cc533b4605a9173ea7c55396972fcb8fa5  *packages/fantastic-packages-feeds-20251229-r1.apk
-0d72c509a699027df838e16e8020b8fef799567524100dd26ad9ebff681f030f  *packages/fastfetch-2.71.0-r1.apk
+14d9bb9447979ba8cf8f7aaa83679d33d185243b596407ecb403fc99143af765  *packages/fastfetch-2.71.0-r1.apk
 bbbf88a66723fb833eddf63f9f6b072a024b45e9035c8a081868707074b40b43  *packages/go-stun-0.1.6-r1.apk
 fe0810372120cac3a4830aa1392559a0a1ed254e8e2869bfd063f2441fea9ca4  *packages/index.json
 a218fd28fd1abd6bb1f8fb5b34d5e2cdbaa14c979a35a69e489c0e1089164532  *packages/internet-detector-1.7.4-r2.apk
@@ -110,8 +107,8 @@ b1ee33936128cac88894aa1c892d08b8b286c5e9e8e7d28ef62b4ff3aacc9e5a  *packages/natm
 b0661c22a08786dc219ab01a8237a3bba4549c849ac71f90973d2ea9666571fc  *packages/natmapt-notify-script-pushover-0.2026.01.24.apk
 b22a906558a6df1a7bf531d8d3e277023ff5160406c9a48fd883981ab709a759  *packages/natmapt-notify-script-telegram-0.2026.01.24.apk
 4205416195d14e713d24165372f2f1372392d53104600e6e2fe53feb1cb99305  *packages/netdata-ssl-1.33.1-r4.apk
-e75f4aba427406a3b67a0b3c4af27b2169212fe6666b7dd2ca9b0238872720e8  *packages/packages.adb
-81522bb739497b879f0683b2d291384da223fdf8efe3fac14b7d457992dcbc07  *packages/packages.adb.asc
+bfcad6c2856459e100daa64b456ad6b4462e87de3c3736fbba3ce0b2860bdcfe  *packages/packages.adb
+0b0bf386ca5c8c7096e7cfb393f3a7a1731a99680949d2695c7309fb2e11ed0b  *packages/packages.adb.asc
 530b1f4846893f0f8233ce3940cdf6ca10051b0e77af409d836d85fb5b0b9482  *packages/pcap-dnsproxy-0.4.9.13~70a40bb3-r1.apk
 f129774b146a0bf7704188536dfdc9a25ca7ae7c4f404bf3810297ecf682b05c  *packages/rgmac-1.5.1-r20240803.apk
 69ae83ecdeed48ee89695746b8110b2de1d9b97c3a34a8cc4a0649c03c8be81b  *packages/scart-0.1.4-r2.apk
@@ -190,8 +187,8 @@ c4380084de446050aa7ec4dddd41f6416732e248500ce7a82e818fd36f0198b1  *special/luci-
 7f437d9e0168f8c36d662fc06bddd6c7e2dbfa509d3487165a687bb0a5375862  *special/luci-i18n-shadowsocks-rust-vi-24.354.13337~0fc7009.apk
 56bb0abcca43cd24e09df086ff4e845bfc88c84d1cfb57f8feae1934e3f12e72  *special/luci-i18n-shadowsocks-rust-zh-cn-24.354.13337~0fc7009.apk
 d75a762bb5598240cd5557e1ae872eadf7f1a91311687f03fc57d8565abf8031  *special/luci-i18n-shadowsocks-rust-zh-tw-24.354.13337~0fc7009.apk
-5dc8a7708f10490e1e3ae59d805c2badcf1deb71a186b0baf7eedbc5e8dec6ef  *special/packages.adb
-479c2c733ab0440e8e11c55f7827c25483fb3575a1bc64eb24997e04784a07ba  *special/packages.adb.asc
+909f4dfff2b48726ad2d2984aabd2bcff74c4d418c1df83654a5cbb6763518fd  *special/packages.adb
+0352a3eec2e2b41c997a95a6fa626c5d58c52944d4a4f72cd1775cf6bebb5b92  *special/packages.adb.asc
 d222813b11e495ba6c14f117f512efed6fc991cbc555c842fbdf94218e9542d3  *special/qbittorrent-5.1.4-r1.apk
 a882e6f8a94cd5604f865a753428aafac4dcfea62aa31c649ffe7a802405bd1d  *special/qt6-plugin-libqcertonlybackend-6.10.1-r1.apk
 3f665546af11e80cbad06a2fdbf448c6e834fee2eab9bec2080d01d76609762f  *special/qt6-plugin-libqminimal-6.10.1-r1.apk
