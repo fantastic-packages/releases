@@ -1,0 +1,901 @@
+Package: bandix
+Version: 0.12.12-r1
+Depends: conntrack, iw, libc, zoneinfo-all
+Provides: bandix-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/openwrt-bandix/openwrt-bandix
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 5239614
+Description: Bandix core service for network traffic monitoring
+
+Package: bandix-plus
+Version: 0.1.3-r1
+Depends: conntrack, iw, libc, zoneinfo-all
+Provides: bandix-plus-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/openwrt-bandix-plus/openwrt-bandix-plus
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 4693317
+Description: Bandix Plus core service for network traffic monitoring
+
+Package: einat-ebpf
+Version: 0.1.11-r1
+Depends: kmod-sched-bpf, kmod-sched-core, libc
+Provides: einat=0.1.11-r1, einat-ebpf-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/einat-ebpf
+License: GPL-2.0-or-later GPL-2.0-only
+URL: https://github.com/EHfive/einat-ebpf
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 2092078
+Description: This eBPF application implements an "Endpoint-Independent Mapping" and "Endpoint-Independent Filtering" NAT(network address translation) on TC egress and ingress hooks.
+
+Package: libQt6Concurrent
+Version: 6.10.1-r1
+Depends: libQt6Core, libatomic1, libc, libstdcpp6, zlib
+Provides: libQt6Concurrent-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 18012
+Description: This package provides the Qt6 Concurrent v6.10.1 library.
+
+Package: libQt6Core
+Version: 6.10.1-r1
+Depends: libatomic1, libc, libpcre2-16, libstdcpp6, zlib
+Provides: libQt6Core-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 10544746
+Description: This package provides the Qt6 Core v6.10.1 library.
+
+Package: libQt6DBus
+Version: 6.10.1-r1
+Depends: libQt6Core, libatomic1, libc, libstdcpp6, zlib
+Provides: libQt6DBus-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 951222
+Description: This package provides the Qt6 DBus v6.10.1 library.
+
+Package: libQt6Gui
+Version: 6.10.1-r1
+Depends: libQt6DBus, libatomic1, libc, libdrm, libfreetype, libstdcpp6, zlib
+Provides: libQt6Gui-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 7307111
+Description: This package provides the Qt6 Gui v6.10.1 library.
+
+Package: libQt6Network
+Version: 6.10.1-r1
+Depends: krb5-libs, libQt6Core, libatomic1, libc, libopenssl3, libstdcpp6, zlib
+Provides: libQt6Network-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 2230239
+Description: This package provides the Qt6 Network v6.10.1 library.
+
+Package: libQt6PrintSupport
+Version: 6.10.1-r1
+Depends: libQt6Widgets, libatomic1, libc, libstdcpp6, zlib
+Provides: libQt6PrintSupport-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 396286
+Description: This package provides the Qt6 PrintSupport v6.10.1 library.
+
+Package: libQt6Sql
+Version: 6.10.1-r1
+Depends: libQt6Core, libatomic1, libc, libstdcpp6, zlib
+Provides: libQt6Sql-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 223335
+Description: This package provides the Qt6 Sql v6.10.1 library.
+
+Package: libQt6Test
+Version: 6.10.1-r1
+Depends: libQt6Core, libatomic1, libc, libstdcpp6, zlib
+Provides: libQt6Test-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 362486
+Description: This package provides the Qt6 Test v6.10.1 library.
+
+Package: libQt6Widgets
+Version: 6.10.1-r1
+Depends: libQt6Gui, libatomic1, libc, libstdcpp6, zlib
+Provides: libQt6Widgets-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 7489707
+Description: This package provides the Qt6 Widgets v6.10.1 library.
+
+Package: libQt6Xml
+Version: 6.10.1-r1
+Depends: libQt6Core, libatomic1, libc, libstdcpp6, zlib
+Provides: libQt6Xml-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 177635
+Description: This package provides the Qt6 Xml v6.10.1 library.
+
+Package: luci-app-bandix
+Version: 0.12.12-r5
+Depends: bandix, curl, libc, luci-base, luci-lib-jsonc
+Provides: luci-app-bandix-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix/luci-app-bandix
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 445306
+Description: LuCI Bandix app for network traffic monitoring
+
+Package: luci-app-bandix-plus
+Version: 0.1.3-r2
+Depends: bandix-plus, curl, libc, luci-base, luci-lib-jsonc
+Provides: luci-app-bandix-plus-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix-plus/luci-app-bandix-plus
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 229585
+Description: LuCI Bandix Plus app for network traffic monitoring
+
+Package: luci-app-einat
+Version: 26.057.52513~50276a2
+Depends: einat-ebpf, libc
+Provides: luci-app-einat-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-einat
+License: MIT
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 5526
+Description: eBPF-based Endpoint-Independent NAT
+
+Package: luci-app-qbittorrent
+Version: 1.0.1-r1
+Depends: libc, qbittorrent
+Provides: luci-app-qbittorrent-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/luci-app-qbittorrent
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 3006
+Description: LuCI support for qBittorrent
+
+Package: luci-app-shadowsocks-rust
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-base, shadowsocks-rust-config
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 77824
+Description: LuCI Support for shadowsocks-rust
+
+Package: luci-i18n-bandix-es
+Version: 26.300.03255~108369b-r5
+Depends: libc, luci-app-bandix
+Provides: luci-i18n-bandix-es-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix/luci-app-bandix
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 23703
+Description: Translation for luci-app-bandix - Español (Spanish)
+
+Package: luci-i18n-bandix-fr
+Version: 26.300.03255~108369b-r5
+Depends: libc, luci-app-bandix
+Provides: luci-i18n-bandix-fr-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix/luci-app-bandix
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 23871
+Description: Translation for luci-app-bandix - Français (French)
+
+Package: luci-i18n-bandix-ja
+Version: 26.300.03255~108369b-r5
+Depends: libc, luci-app-bandix
+Provides: luci-i18n-bandix-ja-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix/luci-app-bandix
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 26609
+Description: Translation for luci-app-bandix - 日本語 (Japanese)
+
+Package: luci-i18n-bandix-pl
+Version: 26.300.03255~108369b-r5
+Depends: libc, luci-app-bandix
+Provides: luci-i18n-bandix-pl-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix/luci-app-bandix
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 22920
+Description: Translation for luci-app-bandix - Polski (Polish)
+
+Package: luci-i18n-bandix-plus-es
+Version: 26.294.39283~c4f002f
+Depends: libc, luci-app-bandix-plus
+Provides: luci-i18n-bandix-plus-es-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix-plus/luci-app-bandix-plus
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 10009
+Description: Translation for luci-app-bandix-plus - Español (Spanish)
+
+Package: luci-i18n-bandix-plus-fr
+Version: 26.294.39283~c4f002f
+Depends: libc, luci-app-bandix-plus
+Provides: luci-i18n-bandix-plus-fr-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix-plus/luci-app-bandix-plus
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 10345
+Description: Translation for luci-app-bandix-plus - Français (French)
+
+Package: luci-i18n-bandix-plus-ja
+Version: 26.294.39283~c4f002f
+Depends: libc, luci-app-bandix-plus
+Provides: luci-i18n-bandix-plus-ja-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix-plus/luci-app-bandix-plus
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 11259
+Description: Translation for luci-app-bandix-plus - 日本語 (Japanese)
+
+Package: luci-i18n-bandix-plus-pl
+Version: 26.294.39283~c4f002f
+Depends: libc, luci-app-bandix-plus
+Provides: luci-i18n-bandix-plus-pl-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix-plus/luci-app-bandix-plus
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 9226
+Description: Translation for luci-app-bandix-plus - Polski (Polish)
+
+Package: luci-i18n-bandix-plus-ru
+Version: 26.294.39283~c4f002f
+Depends: libc, luci-app-bandix-plus
+Provides: luci-i18n-bandix-plus-ru-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix-plus/luci-app-bandix-plus
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 14139
+Description: Translation for luci-app-bandix-plus - Русский (Russian)
+
+Package: luci-i18n-bandix-plus-zh-cn
+Version: 26.294.39283~c4f002f
+Depends: libc, luci-app-bandix-plus
+Provides: luci-i18n-bandix-plus-zh-cn-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix-plus/luci-app-bandix-plus
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 8149
+Description: Translation for luci-app-bandix-plus - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-bandix-plus-zh-tw
+Version: 26.294.39283~c4f002f
+Depends: libc, luci-app-bandix-plus
+Provides: luci-i18n-bandix-plus-zh-tw-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix-plus/luci-app-bandix-plus
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 8150
+Description: Translation for luci-app-bandix-plus - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-bandix-ru
+Version: 26.300.03255~108369b-r5
+Depends: libc, luci-app-bandix
+Provides: luci-i18n-bandix-ru-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix/luci-app-bandix
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 33101
+Description: Translation for luci-app-bandix - Русский (Russian)
+
+Package: luci-i18n-bandix-zh-cn
+Version: 26.300.03255~108369b-r5
+Depends: libc, luci-app-bandix
+Provides: luci-i18n-bandix-zh-cn-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix/luci-app-bandix
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 21947
+Description: Translation for luci-app-bandix - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-bandix-zh-tw
+Version: 26.300.03255~108369b-r5
+Depends: libc, luci-app-bandix
+Provides: luci-i18n-bandix-zh-tw-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-bandix/luci-app-bandix
+License: Apache-2.0
+Maintainer: timsaya
+Architecture: all
+Installed-Size: 22064
+Description: Translation for luci-app-bandix - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-einat-zh-cn
+Version: 26.057.52513~50276a2
+Depends: libc, luci-app-einat
+Provides: luci-i18n-einat-zh-cn-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-einat
+License: MIT
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 1005
+Description: Translation for luci-app-einat - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-einat-zh-tw
+Version: 26.057.52513~50276a2
+Depends: libc, luci-app-einat
+Provides: luci-i18n-einat-zh-tw-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-einat
+License: MIT
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 1010
+Description: Translation for luci-app-einat - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-qbittorrent-zh-cn
+Version: 26.067.38072~4f4d9e0
+Depends: libc, luci-app-qbittorrent
+Provides: luci-i18n-qbittorrent-zh-cn-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/luci-app-qbittorrent
+Architecture: all
+Installed-Size: 541
+Description: Translation for luci-app-qbittorrent - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-shadowsocks-rust-ar
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - العربية (Arabic)
+
+Package: luci-i18n-shadowsocks-rust-bg
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - български (Bulgarian)
+
+Package: luci-i18n-shadowsocks-rust-bn
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - বাংলা (Bengali)
+
+Package: luci-i18n-shadowsocks-rust-ca
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Català (Catalan)
+
+Package: luci-i18n-shadowsocks-rust-cs
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Čeština (Czech)
+
+Package: luci-i18n-shadowsocks-rust-da
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Dansk (Danish)
+
+Package: luci-i18n-shadowsocks-rust-de
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Deutsch (German)
+
+Package: luci-i18n-shadowsocks-rust-el
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Ελληνικά (Greek)
+
+Package: luci-i18n-shadowsocks-rust-es
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Español (Spanish)
+
+Package: luci-i18n-shadowsocks-rust-fi
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Suomi (Finnish)
+
+Package: luci-i18n-shadowsocks-rust-fr
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Français (French)
+
+Package: luci-i18n-shadowsocks-rust-he
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - עִבְרִית (Hebrew)
+
+Package: luci-i18n-shadowsocks-rust-hi
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - हिंदी (Hindi)
+
+Package: luci-i18n-shadowsocks-rust-hu
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Magyar (Hungarian)
+
+Package: luci-i18n-shadowsocks-rust-it
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Italiano (Italian)
+
+Package: luci-i18n-shadowsocks-rust-ja
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - 日本語 (Japanese)
+
+Package: luci-i18n-shadowsocks-rust-ko
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - 한국어 (Korean)
+
+Package: luci-i18n-shadowsocks-rust-lt
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Lietuvių (Lithuanian)
+
+Package: luci-i18n-shadowsocks-rust-mr
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Marāṭhī (Marathi)
+
+Package: luci-i18n-shadowsocks-rust-ms
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Bahasa Melayu (Malay)
+
+Package: luci-i18n-shadowsocks-rust-nl
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Nederlands (Dutch)
+
+Package: luci-i18n-shadowsocks-rust-no
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Norsk (Norwegian)
+
+Package: luci-i18n-shadowsocks-rust-pl
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Polski (Polish)
+
+Package: luci-i18n-shadowsocks-rust-pt
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Português (Portuguese)
+
+Package: luci-i18n-shadowsocks-rust-pt-br
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Português do Brasil (Brazilian Portuguese)
+
+Package: luci-i18n-shadowsocks-rust-ro
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Română (Romanian)
+
+Package: luci-i18n-shadowsocks-rust-ru
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Русский (Russian)
+
+Package: luci-i18n-shadowsocks-rust-sk
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Slovenčina (Slovak)
+
+Package: luci-i18n-shadowsocks-rust-sv
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Svenska (Swedish)
+
+Package: luci-i18n-shadowsocks-rust-tr
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Türkçe (Turkish)
+
+Package: luci-i18n-shadowsocks-rust-uk
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - Українська (Ukrainian)
+
+Package: luci-i18n-shadowsocks-rust-vi
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - Tiếng Việt (Vietnamese)
+
+Package: luci-i18n-shadowsocks-rust-zh-cn
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 12288
+Description: Translation for luci-app-shadowsocks-rust - 简体中文 (Chinese Simplified)
+
+Package: luci-i18n-shadowsocks-rust-zh-tw
+Version: 25.017.46383~e8909b2
+Depends: libc, luci-app-shadowsocks-rust
+Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 16384
+Description: Translation for luci-app-shadowsocks-rust - 繁體中文 (Chinese Traditional)
+
+Package: qbittorrent
+Version: 5.1.4-r1
+Depends: libQt6Core, libQt6Network, libQt6Sql, libQt6Xml, libc, libgcc1, libstdcpp6, qt6-plugin-libqopensslbackend, qt6-plugin-libqsqlite, rblibtorrent2.0
+Provides: qBittorrent=5.1.4-r1, qbittorrent-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qbittorrent
+License: GPL-2.0+
+URL: https://www.qbittorrent.org/
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 9173070
+Description: qBittorrent is a bittorrent client programmed in C++ / Qt that uses libtorrent (sometimes called libtorrent-rasterbar) by Arvid Norberg. It aims to be a good alternative to all other bittorrent clients out there. qBittorrent is fast, stable and provides unicode support as well as many features.
+
+Package: qt6-plugin-libqcertonlybackend
+Version: 6.10.1-r1
+Depends: libQt6Network, libatomic1, libc, libstdcpp6, zlib
+Provides: qt6-plugin-libqcertonlybackend-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 95807
+Description: Qt6 Plugin libqcertonlybackend
+
+Package: qt6-plugin-libqminimal
+Version: 6.10.1-r1
+Depends: libQt6Gui, libatomic1, libc, libstdcpp6, zlib
+Provides: qt6-plugin-libqminimal-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 22077
+Description: Qt6 Plugin libqminimal
+
+Package: qt6-plugin-libqnetworkmanager
+Version: 6.10.1-r1
+Depends: libQt6DBus, libQt6Network, libatomic1, libc, libstdcpp6, zlib
+Provides: qt6-plugin-libqnetworkmanager-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 67725
+Description: Qt6 Plugin libqnetworkmanager
+
+Package: qt6-plugin-libqoffscreen
+Version: 6.10.1-r1
+Depends: libQt6Gui, libatomic1, libc, libstdcpp6, zlib
+Provides: qt6-plugin-libqoffscreen-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 95807
+Description: Qt6 Plugin libqoffscreen
+
+Package: qt6-plugin-libqopensslbackend
+Version: 6.10.1-r1
+Depends: libQt6Network, libatomic1, libc, libstdcpp6, zlib
+Provides: qt6-plugin-libqopensslbackend-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 337474
+Description: Qt6 Plugin libqopensslbackend
+
+Package: qt6-plugin-libqsqlite
+Version: 6.10.1-r1
+Depends: libQt6Sql, libatomic1, libc, libstdcpp6, zlib
+Provides: qt6-plugin-libqsqlite-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 2017789
+Description: Qt6 Plugin libqsqlite
+
+Package: qt6-plugin-libqtuiotouchplugin
+Version: 6.10.1-r1
+Depends: libQt6Gui, libQt6Network, libatomic1, libc, libstdcpp6, zlib
+Provides: qt6-plugin-libqtuiotouchplugin-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 87747
+Description: Qt6 Plugin libqtuiotouchplugin
+
+Package: qt6-plugin-libqxdgdesktopportal
+Version: 6.10.1-r1
+Depends: libQt6Gui, libatomic1, libc, libstdcpp6, zlib
+Provides: qt6-plugin-libqxdgdesktopportal-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/qt6base
+URL: http://qt-project.org
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 141643
+Description: Qt6 Plugin libqxdgdesktopportal
+
+Package: rblibtorrent2.0
+Version: 2.0.11-r1
+Depends: boost, boost-program_options, libatomic1, libc, libgcc1, libopenssl3, libstdcpp6
+Provides: rblibtorrent, rblibtorrent-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-qbittorrent/rblibtorrent
+License: BSD
+URL: https://www.libtorrent.org
+ABIVersion: 2.0
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 3081401
+Description: Rasterbar libtorrent is a C++ library that aims to be a good alternative to all the other bittorrent implementations around. It is a library and not a full featured client, although it comes with a working example client.
+
+Package: shadowsocks-rust-config
+Version: 1.25.0-r1
+Depends: libc, shadowsocks-rust-ssservice
+Provides: shadowsocks-rust-config-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/shadowsocks-rust
+License: MIT
+URL: https://github.com/shadowsocks/shadowsocks-rust
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 97
+Description: shadowsocks-rust config scripts
+
+Package: shadowsocks-rust-sslocal
+Version: 1.25.0-r1
+Depends: libc, shadowsocks-rust-ssservice
+Provides: shadowsocks-rust-sslocal-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/shadowsocks-rust
+License: MIT
+URL: https://github.com/shadowsocks/shadowsocks-rust
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 17
+Description: shadowsocks-rust sslocal. client provides HTTP/SOCKS proxy, port forwarding, transparent proxy and tun.
+
+Package: shadowsocks-rust-ssmanager
+Version: 1.25.0-r1
+Depends: libc, shadowsocks-rust-ssservice
+Provides: shadowsocks-rust-ssmanager-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/shadowsocks-rust
+License: MIT
+URL: https://github.com/shadowsocks/shadowsocks-rust
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 19
+Description: shadowsocks-rust ssmanager. server manager.
+
+Package: shadowsocks-rust-ssserver
+Version: 1.25.0-r1
+Depends: libc, shadowsocks-rust-ssservice
+Provides: shadowsocks-rust-ssserver-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/shadowsocks-rust
+License: MIT
+URL: https://github.com/shadowsocks/shadowsocks-rust
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 18
+Description: shadowsocks-rust ssserver.
+
+Package: shadowsocks-rust-ssservice
+Version: 1.25.0-r1
+Depends: libc
+Provides: shadowsocks-rust-ssservice-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/shadowsocks-rust
+License: MIT
+URL: https://github.com/shadowsocks/shadowsocks-rust
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 7545127
+Description: shadowsocks-rust ssservice. single bundled of local,server,manager. also used to generate safed secured password.
+
+Package: shadowsocks-rust-ssurl
+Version: 1.25.0-r1
+Depends: libc
+Provides: shadowsocks-rust-ssurl-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/shadowsocks-rust
+License: MIT
+URL: https://github.com/shadowsocks/shadowsocks-rust
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 1701384
+Description: shadowsocks-rust ssurl. for encoding/decoding SIP002 URLs.
+
+Package: vmlinux-btf
+Version: 6.12.118-r1
+Depends: libc
+Provides: vmlinux-btf-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/vmlinux-btf/vmlinux-btf
+Architecture: arm_cortex-a15_neon-vfpv4
+Installed-Size: 3211781
+Description: Supplies detached kernel BTF so CO-RE eBPF programs (dae/daed) load on kernels built without CONFIG_DEBUG_INFO_BTF. Builds a shadow kernel from the OpenWrt kernel source with BTF enabled and encodes a detached vmlinux.btf.
+
