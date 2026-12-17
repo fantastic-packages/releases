@@ -165,7 +165,6 @@ Depends: libc
 Provides: mihomo-any
 Source: feeds/fantasticpackages_packages/feeds/fantasticpackages_packages_root/packages/openwrt-fchomo/mihomo
 License: GPL-2.0
-Section: net
 URL: https://wiki.metacubex.one
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: aarch64_generic

@@ -118,6 +118,17 @@ Architecture: all
 Installed-Size: 706200
 Description: FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
 
+Package: luci-app-fchomo
+Version: 26.350.19685~b5c17a5
+Depends: ca-bundle, coreutils-timeout, firewall4, ip-full, kmod-inet-diag, kmod-nft-tproxy, libc, mihomo, wget-ssl, yq
+Provides: luci-app-fchomo-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 705785
+Description: FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
+
 Package: luci-app-interfaces-statistics
 Version: 0.4.2-r2
 Depends: libc
@@ -470,12 +481,30 @@ Architecture: all
 Installed-Size: 33511
 Description: Translation for luci-app-fchomo - 简体中文 (Simplified Chinese)
 
+Package: luci-i18n-fchomo-zh-cn
+Version: 26.350.19685~b5c17a5
+Depends: libc, luci-app-fchomo
+Provides: luci-i18n-fchomo-zh-cn-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
+Architecture: all
+Installed-Size: 33511
+Description: Translation for luci-app-fchomo - 简体中文 (Simplified Chinese)
+
 Package: luci-i18n-fchomo-zh-tw
 Version: 26.346.40301~f43bd34
 Depends: libc, luci-app-fchomo
 Provides: luci-i18n-fchomo-zh-tw-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
 Section: luci
+Architecture: all
+Installed-Size: 33624
+Description: Translation for luci-app-fchomo - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-fchomo-zh-tw
+Version: 26.350.19685~b5c17a5
+Depends: libc, luci-app-fchomo
+Provides: luci-i18n-fchomo-zh-tw-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
 Architecture: all
 Installed-Size: 33624
 Description: Translation for luci-app-fchomo - 正體中文 (Traditional Chinese)
