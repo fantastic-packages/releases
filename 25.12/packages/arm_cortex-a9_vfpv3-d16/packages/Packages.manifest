@@ -80,7 +80,7 @@ Installed-Size: 1
 Description: Installer for fantastic-packages feeds
 
 Package: fastfetch
-Version: 2.71.0-r1
+Version: 2.73.0-r1
 Depends: libc
 Provides: fastfetch-any
 Source: feeds/fantasticpackages_packages/feeds/fantasticpackages_packages_root/packages/fastfetch
@@ -88,7 +88,7 @@ License: MIT
 URL: https://github.com/fastfetch-cli/fastfetch
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: arm_cortex-a9_vfpv3-d16
-Installed-Size: 1391175
+Installed-Size: 1411991
 Description: Fastfetch is a neofetch-like tool for fetching system information and displaying it prettily.
 
 Package: go-stun
@@ -104,14 +104,14 @@ Installed-Size: 2481621
 Description: go-stun is a STUN (RFC 3489, 5389) client implementation in golang (a.k.a. UDP hole punching). RFC 3489: STUN - Simple Traversal of User Datagram Protocol (UDP) Through Network Address Translators (NATs) RFC 5389: Session Traversal Utilities for NAT (STUN)
 
 Package: internet-detector
-Version: 1.7.4-r2
+Version: 1.7.5-r1
 Depends: libc, libuci-lua, lua, luaposix
 Provides: internet-detector-any
 Source: feeds/fantasticpackages_packages/feeds/fantasticpackages_packages_root/luci/luci-app-internet-detector/internet-detector
 URL: https://github.com/gSpotx2f/luci-app-internet-detector
 Maintainer: gSpot <https://github.com/gSpotx2f/luci-app-internet-detector>
 Architecture: all
-Installed-Size: 67898
+Installed-Size: 67884
 Description: Internet-detector is a small daemon for checking Internet availability. Written in Lua using the luaposix library.
 
 Package: internet-detector-mod-email
