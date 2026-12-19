@@ -117,17 +117,6 @@ Installed-Size: 1820
 Description: LuCI Support for fakehttp
 
 Package: luci-app-fchomo
-Version: 26.350.19685~b5c17a5
-Depends: ca-bundle, coreutils-timeout, firewall4, ip-full, kmod-inet-diag, kmod-nft-tproxy, libc, mihomo, wget-ssl, yq
-Provides: luci-app-fchomo-any
-Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
-URL: https://github.com/openwrt/luci
-Maintainer: OpenWrt LuCI community
-Architecture: all
-Installed-Size: 702933
-Description: FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
-
-Package: luci-app-fchomo
 Version: 26.353.11436~5e5940c
 Depends: ca-bundle, coreutils-timeout, firewall4, ip-full, kmod-inet-diag, kmod-nft-tproxy, libc, mihomo, wget-ssl, yq
 Provides: luci-app-fchomo-any
@@ -136,6 +125,17 @@ URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 705547
+Description: FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
+
+Package: luci-app-fchomo
+Version: 26.353.42456~a7b17ac
+Depends: ca-bundle, coreutils-timeout, firewall4, ip-full, kmod-inet-diag, kmod-nft-tproxy, libc, mihomo, wget-ssl, yq
+Provides: luci-app-fchomo-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 705791
 Description: FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
 
 Package: luci-app-interfaces-statistics
@@ -195,6 +195,18 @@ URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 27770
+Description: TCP/UDP port mapping for full cone NAT
+
+Package: luci-app-natmapt
+Version: 26.353.51102~c251ac9
+Depends: coreutils-timeout, libc, natmapt
+Provides: luci-app-natmapt-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 31191
 Description: TCP/UDP port mapping for full cone NAT
 
 Package: luci-app-netdata
@@ -508,7 +520,7 @@ Installed-Size: 3703
 Description: Translation for luci-app-disks-info - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-fchomo-zh-cn
-Version: 26.350.19685~b5c17a5
+Version: 26.353.11436~5e5940c
 Depends: libc, luci-app-fchomo
 Provides: luci-i18n-fchomo-zh-cn-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
@@ -517,16 +529,16 @@ Installed-Size: 33511
 Description: Translation for luci-app-fchomo - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-fchomo-zh-cn
-Version: 26.353.11436~5e5940c
+Version: 26.353.42456~a7b17ac
 Depends: libc, luci-app-fchomo
 Provides: luci-i18n-fchomo-zh-cn-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
 Architecture: all
-Installed-Size: 33511
+Installed-Size: 33539
 Description: Translation for luci-app-fchomo - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-fchomo-zh-tw
-Version: 26.350.19685~b5c17a5
+Version: 26.353.11436~5e5940c
 Depends: libc, luci-app-fchomo
 Provides: luci-i18n-fchomo-zh-tw-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
@@ -535,12 +547,12 @@ Installed-Size: 33624
 Description: Translation for luci-app-fchomo - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-fchomo-zh-tw
-Version: 26.353.11436~5e5940c
+Version: 26.353.42456~a7b17ac
 Depends: libc, luci-app-fchomo
 Provides: luci-i18n-fchomo-zh-tw-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
 Architecture: all
-Installed-Size: 33624
+Installed-Size: 33652
 Description: Translation for luci-app-fchomo - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-interfaces-statistics-ru
@@ -562,15 +574,6 @@ License: MIT
 Architecture: all
 Installed-Size: 837
 Description: Translation for luci-app-interfaces-statistics - 简体中文 (Simplified Chinese)
-
-Package: luci-i18n-internet-detector-ru
-Version: 26.282.71763~e265fcc
-Depends: libc, luci-app-internet-detector
-Provides: luci-i18n-internet-detector-ru-any
-Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-internet-detector/luci-app-internet-detector
-Architecture: all
-Installed-Size: 17583
-Description: Translation for luci-app-internet-detector - Русский (Russian)
 
 Package: luci-i18n-internet-detector-ru
 Version: 26.336.54280~9841b91
@@ -602,8 +605,30 @@ Architecture: all
 Installed-Size: 102
 Description: Translation for luci-app-natmapt - Čeština (Czech)
 
+Package: luci-i18n-natmapt-cs
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-cs-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 102
+Description: Translation for luci-app-natmapt - Čeština (Czech)
+
 Package: luci-i18n-natmapt-da
 Version: 26.309.26055~1b023f9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-da-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 564
+Description: Translation for luci-app-natmapt - Dansk (Danish)
+
+Package: luci-i18n-natmapt-da
+Version: 26.353.51102~c251ac9
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-da-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -624,8 +649,30 @@ Architecture: all
 Installed-Size: 698
 Description: Translation for luci-app-natmapt - Deutsch (German)
 
+Package: luci-i18n-natmapt-de
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-de-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 698
+Description: Translation for luci-app-natmapt - Deutsch (German)
+
 Package: luci-i18n-natmapt-es
 Version: 26.309.26055~1b023f9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-es-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 728
+Description: Translation for luci-app-natmapt - Español (Spanish)
+
+Package: luci-i18n-natmapt-es
+Version: 26.353.51102~c251ac9
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-es-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -646,8 +693,30 @@ Architecture: all
 Installed-Size: 720
 Description: Translation for luci-app-natmapt - Français (French)
 
+Package: luci-i18n-natmapt-fr
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-fr-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 720
+Description: Translation for luci-app-natmapt - Français (French)
+
 Package: luci-i18n-natmapt-it
 Version: 26.309.26055~1b023f9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-it-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 428
+Description: Translation for luci-app-natmapt - Italiano (Italian)
+
+Package: luci-i18n-natmapt-it
+Version: 26.353.51102~c251ac9
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-it-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -668,8 +737,30 @@ Architecture: all
 Installed-Size: 924
 Description: Translation for luci-app-natmapt - Lietuvių (Lithuanian)
 
+Package: luci-i18n-natmapt-lt
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-lt-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 924
+Description: Translation for luci-app-natmapt - Lietuvių (Lithuanian)
+
 Package: luci-i18n-natmapt-nl
 Version: 26.309.26055~1b023f9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-nl-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 580
+Description: Translation for luci-app-natmapt - Nederlands (Dutch)
+
+Package: luci-i18n-natmapt-nl
+Version: 26.353.51102~c251ac9
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-nl-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -690,8 +781,30 @@ Architecture: all
 Installed-Size: 773
 Description: Translation for luci-app-natmapt - Polski (Polish)
 
+Package: luci-i18n-natmapt-pl
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-pl-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 773
+Description: Translation for luci-app-natmapt - Polski (Polish)
+
 Package: luci-i18n-natmapt-pt
 Version: 26.309.26055~1b023f9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-pt-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 721
+Description: Translation for luci-app-natmapt - Português (Portuguese)
+
+Package: luci-i18n-natmapt-pt
+Version: 26.353.51102~c251ac9
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-pt-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -712,8 +825,30 @@ Architecture: all
 Installed-Size: 754
 Description: Translation for luci-app-natmapt - Português do Brasil (Brazilian Portuguese)
 
+Package: luci-i18n-natmapt-pt-br
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-pt-br-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 754
+Description: Translation for luci-app-natmapt - Português do Brasil (Brazilian Portuguese)
+
 Package: luci-i18n-natmapt-ro
 Version: 26.309.26055~1b023f9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-ro-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 765
+Description: Translation for luci-app-natmapt - Română (Romanian)
+
+Package: luci-i18n-natmapt-ro
+Version: 26.353.51102~c251ac9
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-ro-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -734,8 +869,30 @@ Architecture: all
 Installed-Size: 974
 Description: Translation for luci-app-natmapt - Русский (Russian)
 
+Package: luci-i18n-natmapt-ru
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-ru-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 974
+Description: Translation for luci-app-natmapt - Русский (Russian)
+
 Package: luci-i18n-natmapt-sv
 Version: 26.309.26055~1b023f9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-sv-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 102
+Description: Translation for luci-app-natmapt - Svenska (Swedish)
+
+Package: luci-i18n-natmapt-sv
+Version: 26.353.51102~c251ac9
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-sv-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -756,8 +913,30 @@ Architecture: all
 Installed-Size: 103
 Description: Translation for luci-app-natmapt - Türkçe (Turkish)
 
+Package: luci-i18n-natmapt-tr
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-tr-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 103
+Description: Translation for luci-app-natmapt - Türkçe (Turkish)
+
 Package: luci-i18n-natmapt-vi
 Version: 26.309.26055~1b023f9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-vi-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 733
+Description: Translation for luci-app-natmapt - Tiếng Việt (Vietnamese)
+
+Package: luci-i18n-natmapt-vi
+Version: 26.353.51102~c251ac9
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-vi-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -778,6 +957,17 @@ Architecture: all
 Installed-Size: 3648
 Description: Translation for luci-app-natmapt - 简体中文 (Simplified Chinese)
 
+Package: luci-i18n-natmapt-zh-cn
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-zh-cn-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 3944
+Description: Translation for luci-app-natmapt - 简体中文 (Simplified Chinese)
+
 Package: luci-i18n-natmapt-zh-tw
 Version: 26.309.26055~1b023f9
 Depends: libc, luci-app-natmapt
@@ -787,6 +977,17 @@ License: Apache-2.0
 Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
 Architecture: all
 Installed-Size: 3645
+Description: Translation for luci-app-natmapt - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-natmapt-zh-tw
+Version: 26.353.51102~c251ac9
+Depends: libc, luci-app-natmapt
+Provides: luci-i18n-natmapt-zh-tw-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>, Richard Yu <yurichard3839@gmail.com>
+Architecture: all
+Installed-Size: 3945
 Description: Translation for luci-app-natmapt - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-netdata-zh-cn
