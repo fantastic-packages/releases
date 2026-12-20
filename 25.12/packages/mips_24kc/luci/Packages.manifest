@@ -175,7 +175,7 @@ Installed-Size: 38812
 Description: Advanced syslog and kernel log (tail, search, etc)
 
 Package: luci-app-natmapt
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: coreutils-timeout, libc, natmapt
 Provides: luci-app-natmapt-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -183,11 +183,11 @@ License: Apache-2.0
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 31191
+Installed-Size: 31216
 Description: TCP/UDP port mapping for full cone NAT
 
 Package: luci-app-natmapt
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: coreutils-timeout, libc, natmapt
 Provides: luci-app-natmapt-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -566,7 +566,7 @@ Installed-Size: 2017
 Description: Translation for luci-app-log-viewer - Русский (Russian)
 
 Package: luci-i18n-natmapt-cs
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-cs-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -577,7 +577,7 @@ Installed-Size: 102
 Description: Translation for luci-app-natmapt - Čeština (Czech)
 
 Package: luci-i18n-natmapt-cs
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-cs-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -588,7 +588,7 @@ Installed-Size: 102
 Description: Translation for luci-app-natmapt - Čeština (Czech)
 
 Package: luci-i18n-natmapt-da
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-da-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -599,7 +599,7 @@ Installed-Size: 564
 Description: Translation for luci-app-natmapt - Dansk (Danish)
 
 Package: luci-i18n-natmapt-da
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-da-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -610,7 +610,7 @@ Installed-Size: 564
 Description: Translation for luci-app-natmapt - Dansk (Danish)
 
 Package: luci-i18n-natmapt-de
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-de-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -621,7 +621,7 @@ Installed-Size: 698
 Description: Translation for luci-app-natmapt - Deutsch (German)
 
 Package: luci-i18n-natmapt-de
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-de-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -632,7 +632,7 @@ Installed-Size: 698
 Description: Translation for luci-app-natmapt - Deutsch (German)
 
 Package: luci-i18n-natmapt-es
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-es-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -643,7 +643,7 @@ Installed-Size: 728
 Description: Translation for luci-app-natmapt - Español (Spanish)
 
 Package: luci-i18n-natmapt-es
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-es-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -654,7 +654,7 @@ Installed-Size: 728
 Description: Translation for luci-app-natmapt - Español (Spanish)
 
 Package: luci-i18n-natmapt-fr
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-fr-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -665,7 +665,7 @@ Installed-Size: 720
 Description: Translation for luci-app-natmapt - Français (French)
 
 Package: luci-i18n-natmapt-fr
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-fr-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -676,7 +676,7 @@ Installed-Size: 720
 Description: Translation for luci-app-natmapt - Français (French)
 
 Package: luci-i18n-natmapt-it
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-it-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -687,7 +687,7 @@ Installed-Size: 428
 Description: Translation for luci-app-natmapt - Italiano (Italian)
 
 Package: luci-i18n-natmapt-it
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-it-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -698,7 +698,7 @@ Installed-Size: 428
 Description: Translation for luci-app-natmapt - Italiano (Italian)
 
 Package: luci-i18n-natmapt-lt
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-lt-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -709,7 +709,7 @@ Installed-Size: 924
 Description: Translation for luci-app-natmapt - Lietuvių (Lithuanian)
 
 Package: luci-i18n-natmapt-lt
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-lt-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -720,7 +720,7 @@ Installed-Size: 924
 Description: Translation for luci-app-natmapt - Lietuvių (Lithuanian)
 
 Package: luci-i18n-natmapt-nl
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-nl-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -731,7 +731,7 @@ Installed-Size: 580
 Description: Translation for luci-app-natmapt - Nederlands (Dutch)
 
 Package: luci-i18n-natmapt-nl
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-nl-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -742,7 +742,7 @@ Installed-Size: 580
 Description: Translation for luci-app-natmapt - Nederlands (Dutch)
 
 Package: luci-i18n-natmapt-pl
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-pl-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -753,7 +753,7 @@ Installed-Size: 773
 Description: Translation for luci-app-natmapt - Polski (Polish)
 
 Package: luci-i18n-natmapt-pl
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-pl-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -764,7 +764,7 @@ Installed-Size: 773
 Description: Translation for luci-app-natmapt - Polski (Polish)
 
 Package: luci-i18n-natmapt-pt
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-pt-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -775,7 +775,7 @@ Installed-Size: 721
 Description: Translation for luci-app-natmapt - Português (Portuguese)
 
 Package: luci-i18n-natmapt-pt
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-pt-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -786,7 +786,7 @@ Installed-Size: 721
 Description: Translation for luci-app-natmapt - Português (Portuguese)
 
 Package: luci-i18n-natmapt-pt-br
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-pt-br-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -797,7 +797,7 @@ Installed-Size: 754
 Description: Translation for luci-app-natmapt - Português do Brasil (Brazilian Portuguese)
 
 Package: luci-i18n-natmapt-pt-br
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-pt-br-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -808,7 +808,7 @@ Installed-Size: 754
 Description: Translation for luci-app-natmapt - Português do Brasil (Brazilian Portuguese)
 
 Package: luci-i18n-natmapt-ro
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-ro-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -819,7 +819,7 @@ Installed-Size: 765
 Description: Translation for luci-app-natmapt - Română (Romanian)
 
 Package: luci-i18n-natmapt-ro
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-ro-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -830,7 +830,7 @@ Installed-Size: 765
 Description: Translation for luci-app-natmapt - Română (Romanian)
 
 Package: luci-i18n-natmapt-ru
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-ru-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -841,7 +841,7 @@ Installed-Size: 974
 Description: Translation for luci-app-natmapt - Русский (Russian)
 
 Package: luci-i18n-natmapt-ru
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-ru-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -852,7 +852,7 @@ Installed-Size: 974
 Description: Translation for luci-app-natmapt - Русский (Russian)
 
 Package: luci-i18n-natmapt-sv
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-sv-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -863,7 +863,7 @@ Installed-Size: 102
 Description: Translation for luci-app-natmapt - Svenska (Swedish)
 
 Package: luci-i18n-natmapt-sv
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-sv-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -874,7 +874,7 @@ Installed-Size: 102
 Description: Translation for luci-app-natmapt - Svenska (Swedish)
 
 Package: luci-i18n-natmapt-tr
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-tr-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -885,7 +885,7 @@ Installed-Size: 103
 Description: Translation for luci-app-natmapt - Türkçe (Turkish)
 
 Package: luci-i18n-natmapt-tr
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-tr-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -896,7 +896,7 @@ Installed-Size: 103
 Description: Translation for luci-app-natmapt - Türkçe (Turkish)
 
 Package: luci-i18n-natmapt-vi
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-vi-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -907,7 +907,7 @@ Installed-Size: 733
 Description: Translation for luci-app-natmapt - Tiếng Việt (Vietnamese)
 
 Package: luci-i18n-natmapt-vi
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-vi-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -918,7 +918,7 @@ Installed-Size: 733
 Description: Translation for luci-app-natmapt - Tiếng Việt (Vietnamese)
 
 Package: luci-i18n-natmapt-zh-cn
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-zh-cn-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -929,7 +929,7 @@ Installed-Size: 3944
 Description: Translation for luci-app-natmapt - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-natmapt-zh-cn
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-zh-cn-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -940,7 +940,7 @@ Installed-Size: 3944
 Description: Translation for luci-app-natmapt - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-natmapt-zh-tw
-Version: 26.353.51102~c251ac9
+Version: 26.353.54471~6f2364b
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-zh-tw-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
@@ -951,7 +951,7 @@ Installed-Size: 3945
 Description: Translation for luci-app-natmapt - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-natmapt-zh-tw
-Version: 26.353.54471~6f2364b
+Version: 26.354.31235~d2eff81
 Depends: libc, luci-app-natmapt
 Provides: luci-i18n-natmapt-zh-tw-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-natmapt
