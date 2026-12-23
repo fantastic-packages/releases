@@ -127,6 +127,17 @@ Architecture: all
 Installed-Size: 705791
 Description: FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
 
+Package: luci-app-fchomo
+Version: 26.357.54458~39f33a9
+Depends: ca-bundle, coreutils-timeout, firewall4, ip-full, kmod-inet-diag, kmod-nft-tproxy, libc, mihomo, wget-ssl, yq
+Provides: luci-app-fchomo-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 705906
+Description: FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
+
 Package: luci-app-interfaces-statistics
 Version: 0.4.2-r2
 Depends: libc
@@ -208,18 +219,6 @@ Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 24024
 Description: Test Net speed
-
-Package: luci-app-packagesync
-Version: 26.221.27428~b139d08
-Depends: bash, blockd, curl, getopt, jsonfilter, libc, ncat-full, rsync
-Provides: luci-app-packagesync-any
-Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-packagesync
-License: GPL-3.0
-URL: https://github.com/openwrt/luci
-Maintainer: OpenWrt LuCI community
-Architecture: all
-Installed-Size: 39619
-Description: Used to build a local mirror feeds source on the router
 
 Package: luci-app-packagesync
 Version: 26.357.50273~68b6d8a
@@ -517,8 +516,26 @@ Architecture: all
 Installed-Size: 33539
 Description: Translation for luci-app-fchomo - 简体中文 (Simplified Chinese)
 
+Package: luci-i18n-fchomo-zh-cn
+Version: 26.357.54458~39f33a9
+Depends: libc, luci-app-fchomo
+Provides: luci-i18n-fchomo-zh-cn-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
+Architecture: all
+Installed-Size: 33539
+Description: Translation for luci-app-fchomo - 简体中文 (Simplified Chinese)
+
 Package: luci-i18n-fchomo-zh-tw
 Version: 26.353.42456~a7b17ac
+Depends: libc, luci-app-fchomo
+Provides: luci-i18n-fchomo-zh-tw-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
+Architecture: all
+Installed-Size: 33652
+Description: Translation for luci-app-fchomo - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-fchomo-zh-tw
+Version: 26.357.54458~39f33a9
 Depends: libc, luci-app-fchomo
 Provides: luci-i18n-fchomo-zh-tw-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
@@ -806,17 +823,6 @@ Installed-Size: 1544
 Description: Translation for luci-app-netspeedtest - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-packagesync-zh-cn
-Version: 26.221.27428~b139d08
-Depends: libc, luci-app-packagesync
-Provides: luci-i18n-packagesync-zh-cn-any
-Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-packagesync
-License: GPL-3.0
-Maintainer: Anya Lin <hukk1996@gmail.com>
-Architecture: all
-Installed-Size: 1853
-Description: Translation for luci-app-packagesync - 简体中文 (Simplified Chinese)
-
-Package: luci-i18n-packagesync-zh-cn
 Version: 26.357.50273~68b6d8a
 Depends: libc, luci-app-packagesync
 Provides: luci-i18n-packagesync-zh-cn-any
@@ -826,17 +832,6 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 1853
 Description: Translation for luci-app-packagesync - 简体中文 (Simplified Chinese)
-
-Package: luci-i18n-packagesync-zh-tw
-Version: 26.221.27428~b139d08
-Depends: libc, luci-app-packagesync
-Provides: luci-i18n-packagesync-zh-tw-any
-Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-packagesync
-License: GPL-3.0
-Maintainer: Anya Lin <hukk1996@gmail.com>
-Architecture: all
-Installed-Size: 1854
-Description: Translation for luci-app-packagesync - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-packagesync-zh-tw
 Version: 26.357.50273~68b6d8a
