@@ -298,7 +298,7 @@ Installed-Size: 27141945
 Description: Command Line Interface and pure Go API to Test Internet Speed using speedtest.net
 
 Package: stuntman-client
-Version: 1.2.17~1582042c-r20260906
+Version: 1.2.17~846e97b3-r20261224
 Depends: libc, libopenssl3, libpthread, libstdcpp6
 Provides: stuntman-client-any
 Source: feeds/fantasticpackages_packages/feeds/fantasticpackages_packages_root/packages/stuntman
@@ -310,7 +310,7 @@ Installed-Size: 69660
 Description: An open source STUN server and client code by john selbie. Compliant with the latest RFCs including 5389, 5769, and 5780. Also includes backwards compatibility for RFC 3489.
 
 Package: stuntman-server
-Version: 1.2.17~1582042c-r20260906
+Version: 1.2.17~846e97b3-r20261224
 Depends: libc, libopenssl3, libpthread, libstdcpp6
 Provides: stuntman-server-any
 Source: feeds/fantasticpackages_packages/feeds/fantasticpackages_packages_root/packages/stuntman
@@ -322,7 +322,7 @@ Installed-Size: 180253
 Description: An open source STUN server and client code by john selbie. Compliant with the latest RFCs including 5389, 5769, and 5780. Also includes backwards compatibility for RFC 3489.
 
 Package: stuntman-testcode
-Version: 1.2.17~1582042c-r20260906
+Version: 1.2.17~846e97b3-r20261224
 Depends: libc, libopenssl3, libpthread, libstdcpp6
 Provides: stuntman-testcode-any
 Source: feeds/fantasticpackages_packages/feeds/fantasticpackages_packages_root/packages/stuntman
@@ -330,7 +330,7 @@ License: Apache-2.0
 URL: https://github.com/jselbie/stunserver
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: arm_cortex-a9_vfpv3-d16
-Installed-Size: 122910
+Installed-Size: 127006
 Description: An open source STUN server and client code by john selbie. Compliant with the latest RFCs including 5389, 5769, and 5780. Also includes backwards compatibility for RFC 3489.
 
 Package: uci-alwaysonline
