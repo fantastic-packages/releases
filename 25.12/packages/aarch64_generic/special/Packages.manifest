@@ -21,15 +21,15 @@ Installed-Size: 5104377
 Description: Bandix Plus core service for network traffic monitoring
 
 Package: einat-ebpf
-Version: 0.1.11-r1
+Version: 0.1.11-r2
 Depends: kmod-sched-bpf, kmod-sched-core, libbpf1, libc
-Provides: einat=0.1.11-r1, einat-ebpf-any
+Provides: einat=0.1.11-r2, einat-ebpf-any
 Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/einat-ebpf
 License: GPL-2.0-or-later GPL-2.0-only
 URL: https://github.com/EHfive/einat-ebpf
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: aarch64_generic
-Installed-Size: 2433770
+Installed-Size: 2438184
 Description: This eBPF application implements an "Endpoint-Independent Mapping" and "Endpoint-Independent Filtering" NAT(network address translation) on TC egress and ingress hooks.
 
 Package: libQt6Concurrent
@@ -166,6 +166,18 @@ URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 5526
+Description: eBPF-based Endpoint-Independent NAT
+
+Package: luci-app-einat
+Version: 26.359.52982~052aac7
+Depends: einat-ebpf, libc
+Provides: luci-app-einat-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-einat
+License: MIT
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 6694
 Description: eBPF-based Endpoint-Independent NAT
 
 Package: luci-app-qbittorrent
@@ -355,6 +367,17 @@ Architecture: all
 Installed-Size: 1005
 Description: Translation for luci-app-einat - 简体中文 (Simplified Chinese)
 
+Package: luci-i18n-einat-zh-cn
+Version: 26.359.52982~052aac7
+Depends: libc, luci-app-einat
+Provides: luci-i18n-einat-zh-cn-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-einat
+License: MIT
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 1109
+Description: Translation for luci-app-einat - 简体中文 (Simplified Chinese)
+
 Package: luci-i18n-einat-zh-tw
 Version: 26.057.52513~50276a2
 Depends: libc, luci-app-einat
@@ -364,6 +387,17 @@ License: MIT
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 1010
+Description: Translation for luci-app-einat - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-einat-zh-tw
+Version: 26.359.52982~052aac7
+Depends: libc, luci-app-einat
+Provides: luci-i18n-einat-zh-tw-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-einat
+License: MIT
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 1122
 Description: Translation for luci-app-einat - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-qbittorrent-zh-cn
