@@ -10,16 +10,6 @@ Architecture: all
 Installed-Size: 3106
 Description: Hijack/bypass Windows NCSI and iOS portal detection
 
-Package: luci-app-argon-config
-Version: 1.0-r20230608
-Depends: libc, luci-theme-argon
-Source: /feed/luci/luci-app-argon-config
-URL: https://github.com/openwrt/luci
-Maintainer: OpenWrt LuCI community
-Architecture: all
-Installed-Size: 40960
-Description: LuCI app for Argon theme configuration
-
 Package: luci-app-change-mac
 Version: 0.3.9-r1
 Depends: bash, getopt, libc, rgmac
@@ -117,14 +107,14 @@ Installed-Size: 1820
 Description: LuCI Support for fakehttp
 
 Package: luci-app-fchomo
-Version: 26.358.40215~6ac54a7
+Version: 26.360.44355~816c2f9
 Depends: ca-bundle, coreutils-timeout, firewall4, ip-full, kmod-inet-diag, kmod-nft-tproxy, libc, mihomo, wget-ssl, yq
 Provides: luci-app-fchomo-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 705906
+Installed-Size: 712791
 Description: FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
 
 Package: luci-app-interfaces-statistics
@@ -185,17 +175,6 @@ Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 31216
 Description: TCP/UDP port mapping for full cone NAT
-
-Package: luci-app-netdata
-Version: 25.017.49982~a9e59b2
-Depends: libc, netdata-ssl, openssl-util
-Source: /feed/luci/luci-app-netdata
-License: GPL-3.0
-URL: https://github.com/openwrt/luci
-Maintainer: OpenWrt LuCI community
-Architecture: all
-Installed-Size: 24576
-Description: Real-time performance monitoring
 
 Package: luci-app-netspeedtest
 Version: 26.345.51881~a78c230
@@ -323,33 +302,6 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 896
 Description: Translation for luci-app-alwaysonline - 正體中文 (Traditional Chinese)
-
-Package: luci-i18n-argon-config-es
-Version: 23.357.34048~f539d96
-Depends: libc, luci-app-argon-config
-Source: /feed/luci/luci-app-argon-config
-Maintainer: jerrykuku <jerrykuku@qq.com>
-Architecture: all
-Installed-Size: 12288
-Description: Translation for luci-app-argon-config - Español (Spanish)
-
-Package: luci-i18n-argon-config-zh-cn
-Version: 23.357.34048~f539d96
-Depends: libc, luci-app-argon-config
-Source: /feed/luci/luci-app-argon-config
-Maintainer: jerrykuku <jerrykuku@qq.com>
-Architecture: all
-Installed-Size: 12288
-Description: Translation for luci-app-argon-config - 简体中文 (Chinese Simplified)
-
-Package: luci-i18n-argon-config-zh-tw
-Version: 23.357.34048~f539d96
-Depends: libc, luci-app-argon-config
-Source: /feed/luci/luci-app-argon-config
-Maintainer: jerrykuku <jerrykuku@qq.com>
-Architecture: all
-Installed-Size: 12288
-Description: Translation for luci-app-argon-config - 繁體中文 (Chinese Traditional)
 
 Package: luci-i18n-change-mac-zh-cn
 Version: 26.057.52570~f2bfd94
@@ -497,21 +449,21 @@ Installed-Size: 3703
 Description: Translation for luci-app-disks-info - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-fchomo-zh-cn
-Version: 26.358.40215~6ac54a7
+Version: 26.360.44355~816c2f9
 Depends: libc, luci-app-fchomo
 Provides: luci-i18n-fchomo-zh-cn-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
 Architecture: all
-Installed-Size: 33539
+Installed-Size: 34251
 Description: Translation for luci-app-fchomo - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-fchomo-zh-tw
-Version: 26.358.40215~6ac54a7
+Version: 26.360.44355~816c2f9
 Depends: libc, luci-app-fchomo
 Provides: luci-i18n-fchomo-zh-tw-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/openwrt-fchomo/luci-app-fchomo
 Architecture: all
-Installed-Size: 33652
+Installed-Size: 34376
 Description: Translation for luci-app-fchomo - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-interfaces-statistics-ru
@@ -751,26 +703,6 @@ Architecture: all
 Installed-Size: 3945
 Description: Translation for luci-app-natmapt - 正體中文 (Traditional Chinese)
 
-Package: luci-i18n-netdata-zh-cn
-Version: 25.017.49982~a9e59b2
-Depends: libc, luci-app-netdata
-Source: /feed/luci/luci-app-netdata
-License: GPL-3.0
-Maintainer: Anya Lin <hukk1996@gmail.com>
-Architecture: all
-Installed-Size: 12288
-Description: Translation for luci-app-netdata - 简体中文 (Chinese Simplified)
-
-Package: luci-i18n-netdata-zh-tw
-Version: 25.017.49982~a9e59b2
-Depends: libc, luci-app-netdata
-Source: /feed/luci/luci-app-netdata
-License: GPL-3.0
-Maintainer: Anya Lin <hukk1996@gmail.com>
-Architecture: all
-Installed-Size: 12288
-Description: Translation for luci-app-netdata - 繁體中文 (Chinese Traditional)
-
 Package: luci-i18n-netspeedtest-zh-cn
 Version: 26.345.51881~a78c230
 Depends: libc, luci-app-netspeedtest
@@ -900,42 +832,35 @@ Installed-Size: 1250
 Description: Translation for luci-app-tinyfilemanager - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-tn-netports-ru
-Version: 25.017.50507~bd60543
+Version: 24.354.13116~47097a4
 Depends: libc, luci-app-tn-netports
-Source: /feed/luci/luci-app-tn-netports
+Provides: luci-i18n-tn-netports-ru-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-tn-netports
 License: MIT
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
-Installed-Size: 12288
+Installed-Size: 1444
 Description: Translation for luci-app-tn-netports - Русский (Russian)
 
 Package: luci-i18n-tn-netports-zh-cn
-Version: 25.017.50507~bd60543
+Version: 24.354.13116~47097a4
 Depends: libc, luci-app-tn-netports
-Source: /feed/luci/luci-app-tn-netports
+Provides: luci-i18n-tn-netports-zh-cn-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-tn-netports
 License: MIT
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
-Installed-Size: 12288
-Description: Translation for luci-app-tn-netports - 简体中文 (Chinese Simplified)
+Installed-Size: 1454
+Description: Translation for luci-app-tn-netports - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-tn-netports-zh-tw
-Version: 25.017.50507~bd60543
+Version: 24.354.13116~47097a4
 Depends: libc, luci-app-tn-netports
-Source: /feed/luci/luci-app-tn-netports
+Provides: luci-i18n-tn-netports-zh-tw-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-tn-netports
 License: MIT
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
-Installed-Size: 12288
-Description: Translation for luci-app-tn-netports - 繁體中文 (Chinese Traditional)
-
-Package: luci-theme-argon
-Version: 24.354.21394~1a22c2e
-Depends: curl, jsonfilter, libc, luci-lua-runtime
-Source: /feed/luci/luci-theme-argon
-URL: https://github.com/openwrt/luci
-Maintainer: OpenWrt LuCI community
-Architecture: all
-Installed-Size: 827392
-Description: Argon Theme
+Installed-Size: 1471
+Description: Translation for luci-app-tn-netports - 正體中文 (Traditional Chinese)
 
