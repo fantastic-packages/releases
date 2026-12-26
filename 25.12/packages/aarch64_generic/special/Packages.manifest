@@ -180,6 +180,18 @@ Installed-Size: 3006
 Description: LuCI support for qBittorrent
 
 Package: luci-app-shadowsocks-rust
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-base, shadowsocks-rust-config
+Provides: luci-app-shadowsocks-rust-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 35131
+Description: LuCI Support for shadowsocks-rust
+
+Package: luci-app-shadowsocks-rust
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-base, shadowsocks-rust-config
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -376,6 +388,17 @@ Installed-Size: 541
 Description: Translation for luci-app-qbittorrent - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-shadowsocks-rust-ar
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-ar-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 752
+Description: Translation for luci-app-shadowsocks-rust - العربية (Arabic)
+
+Package: luci-i18n-shadowsocks-rust-ar
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -384,6 +407,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - العربية (Arabic)
+
+Package: luci-i18n-shadowsocks-rust-bg
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-bg-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 543
+Description: Translation for luci-app-shadowsocks-rust - български (Bulgarian)
 
 Package: luci-i18n-shadowsocks-rust-bg
 Version: 25.017.46383~e8909b2
@@ -396,6 +430,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - български (Bulgarian)
 
 Package: luci-i18n-shadowsocks-rust-bn
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-bn-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 446
+Description: Translation for luci-app-shadowsocks-rust - বাংলা (Bengali)
+
+Package: luci-i18n-shadowsocks-rust-bn
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -404,6 +449,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - বাংলা (Bengali)
+
+Package: luci-i18n-shadowsocks-rust-ca
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-ca-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 398
+Description: Translation for luci-app-shadowsocks-rust - Català (Catalan)
 
 Package: luci-i18n-shadowsocks-rust-ca
 Version: 25.017.46383~e8909b2
@@ -416,6 +472,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Català (Catalan)
 
 Package: luci-i18n-shadowsocks-rust-cs
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-cs-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 670
+Description: Translation for luci-app-shadowsocks-rust - Čeština (Czech)
+
+Package: luci-i18n-shadowsocks-rust-cs
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -424,6 +491,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Čeština (Czech)
+
+Package: luci-i18n-shadowsocks-rust-da
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-da-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 499
+Description: Translation for luci-app-shadowsocks-rust - Dansk (Danish)
 
 Package: luci-i18n-shadowsocks-rust-da
 Version: 25.017.46383~e8909b2
@@ -436,6 +514,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Dansk (Danish)
 
 Package: luci-i18n-shadowsocks-rust-de
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-de-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4621
+Description: Translation for luci-app-shadowsocks-rust - Deutsch (German)
+
+Package: luci-i18n-shadowsocks-rust-de
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -444,6 +533,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Deutsch (German)
+
+Package: luci-i18n-shadowsocks-rust-el
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-el-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 409
+Description: Translation for luci-app-shadowsocks-rust - Ελληνικά (Greek)
 
 Package: luci-i18n-shadowsocks-rust-el
 Version: 25.017.46383~e8909b2
@@ -456,6 +556,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Ελληνικά (Greek)
 
 Package: luci-i18n-shadowsocks-rust-es
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-es-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4859
+Description: Translation for luci-app-shadowsocks-rust - Español (Spanish)
+
+Package: luci-i18n-shadowsocks-rust-es
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -464,6 +575,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Español (Spanish)
+
+Package: luci-i18n-shadowsocks-rust-fi
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-fi-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 636
+Description: Translation for luci-app-shadowsocks-rust - Suomi (Finnish)
 
 Package: luci-i18n-shadowsocks-rust-fi
 Version: 25.017.46383~e8909b2
@@ -476,6 +598,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Suomi (Finnish)
 
 Package: luci-i18n-shadowsocks-rust-fr
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-fr-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 2391
+Description: Translation for luci-app-shadowsocks-rust - Français (French)
+
+Package: luci-i18n-shadowsocks-rust-fr
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -484,6 +617,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Français (French)
+
+Package: luci-i18n-shadowsocks-rust-he
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-he-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 390
+Description: Translation for luci-app-shadowsocks-rust - עִבְרִית (Hebrew)
 
 Package: luci-i18n-shadowsocks-rust-he
 Version: 25.017.46383~e8909b2
@@ -496,6 +640,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - עִבְרִית (Hebrew)
 
 Package: luci-i18n-shadowsocks-rust-hi
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-hi-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 212
+Description: Translation for luci-app-shadowsocks-rust - हिंदी (Hindi)
+
+Package: luci-i18n-shadowsocks-rust-hi
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -504,6 +659,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - हिंदी (Hindi)
+
+Package: luci-i18n-shadowsocks-rust-hu
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-hu-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4719
+Description: Translation for luci-app-shadowsocks-rust - Magyar (Hungarian)
 
 Package: luci-i18n-shadowsocks-rust-hu
 Version: 25.017.46383~e8909b2
@@ -516,6 +682,17 @@ Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Magyar (Hungarian)
 
 Package: luci-i18n-shadowsocks-rust-it
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-it-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 5259
+Description: Translation for luci-app-shadowsocks-rust - Italiano (Italian)
+
+Package: luci-i18n-shadowsocks-rust-it
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -524,6 +701,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Italiano (Italian)
+
+Package: luci-i18n-shadowsocks-rust-ja
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-ja-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 757
+Description: Translation for luci-app-shadowsocks-rust - 日本語 (Japanese)
 
 Package: luci-i18n-shadowsocks-rust-ja
 Version: 25.017.46383~e8909b2
@@ -536,6 +724,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - 日本語 (Japanese)
 
 Package: luci-i18n-shadowsocks-rust-ko
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-ko-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 479
+Description: Translation for luci-app-shadowsocks-rust - 한국어 (Korean)
+
+Package: luci-i18n-shadowsocks-rust-ko
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -544,6 +743,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - 한국어 (Korean)
+
+Package: luci-i18n-shadowsocks-rust-lt
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-lt-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 1987
+Description: Translation for luci-app-shadowsocks-rust - Lietuvių (Lithuanian)
 
 Package: luci-i18n-shadowsocks-rust-lt
 Version: 25.017.46383~e8909b2
@@ -556,6 +766,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Lietuvių (Lithuanian)
 
 Package: luci-i18n-shadowsocks-rust-mr
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-mr-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 646
+Description: Translation for luci-app-shadowsocks-rust - Marāṭhī (Marathi)
+
+Package: luci-i18n-shadowsocks-rust-mr
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -564,6 +785,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Marāṭhī (Marathi)
+
+Package: luci-i18n-shadowsocks-rust-ms
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-ms-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 290
+Description: Translation for luci-app-shadowsocks-rust - Bahasa Melayu (Malay)
 
 Package: luci-i18n-shadowsocks-rust-ms
 Version: 25.017.46383~e8909b2
@@ -576,6 +808,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Bahasa Melayu (Malay)
 
 Package: luci-i18n-shadowsocks-rust-nl
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-nl-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4507
+Description: Translation for luci-app-shadowsocks-rust - Nederlands (Dutch)
+
+Package: luci-i18n-shadowsocks-rust-nl
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -584,6 +827,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Nederlands (Dutch)
+
+Package: luci-i18n-shadowsocks-rust-no
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-no-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 538
+Description: Translation for luci-app-shadowsocks-rust - Norsk (Norwegian)
 
 Package: luci-i18n-shadowsocks-rust-no
 Version: 25.017.46383~e8909b2
@@ -596,6 +850,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Norsk (Norwegian)
 
 Package: luci-i18n-shadowsocks-rust-pl
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-pl-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4728
+Description: Translation for luci-app-shadowsocks-rust - Polski (Polish)
+
+Package: luci-i18n-shadowsocks-rust-pl
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -604,6 +869,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Polski (Polish)
+
+Package: luci-i18n-shadowsocks-rust-pt
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-pt-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4744
+Description: Translation for luci-app-shadowsocks-rust - Português (Portuguese)
 
 Package: luci-i18n-shadowsocks-rust-pt
 Version: 25.017.46383~e8909b2
@@ -616,6 +892,17 @@ Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Português (Portuguese)
 
 Package: luci-i18n-shadowsocks-rust-pt-br
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-pt-br-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 5229
+Description: Translation for luci-app-shadowsocks-rust - Português do Brasil (Brazilian Portuguese)
+
+Package: luci-i18n-shadowsocks-rust-pt-br
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -624,6 +911,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Português do Brasil (Brazilian Portuguese)
+
+Package: luci-i18n-shadowsocks-rust-ro
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-ro-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4928
+Description: Translation for luci-app-shadowsocks-rust - Română (Romanian)
 
 Package: luci-i18n-shadowsocks-rust-ro
 Version: 25.017.46383~e8909b2
@@ -636,6 +934,17 @@ Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Română (Romanian)
 
 Package: luci-i18n-shadowsocks-rust-ru
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-ru-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 6733
+Description: Translation for luci-app-shadowsocks-rust - Русский (Russian)
+
+Package: luci-i18n-shadowsocks-rust-ru
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -644,6 +953,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Русский (Russian)
+
+Package: luci-i18n-shadowsocks-rust-sk
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-sk-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 569
+Description: Translation for luci-app-shadowsocks-rust - Slovenčina (Slovak)
 
 Package: luci-i18n-shadowsocks-rust-sk
 Version: 25.017.46383~e8909b2
@@ -656,6 +976,17 @@ Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Slovenčina (Slovak)
 
 Package: luci-i18n-shadowsocks-rust-sv
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-sv-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 834
+Description: Translation for luci-app-shadowsocks-rust - Svenska (Swedish)
+
+Package: luci-i18n-shadowsocks-rust-sv
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -664,6 +995,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Svenska (Swedish)
+
+Package: luci-i18n-shadowsocks-rust-tr
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-tr-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4691
+Description: Translation for luci-app-shadowsocks-rust - Türkçe (Turkish)
 
 Package: luci-i18n-shadowsocks-rust-tr
 Version: 25.017.46383~e8909b2
@@ -676,6 +1018,17 @@ Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Türkçe (Turkish)
 
 Package: luci-i18n-shadowsocks-rust-uk
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-uk-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 921
+Description: Translation for luci-app-shadowsocks-rust - Українська (Ukrainian)
+
+Package: luci-i18n-shadowsocks-rust-uk
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -684,6 +1037,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - Українська (Ukrainian)
+
+Package: luci-i18n-shadowsocks-rust-vi
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-vi-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 5008
+Description: Translation for luci-app-shadowsocks-rust - Tiếng Việt (Vietnamese)
 
 Package: luci-i18n-shadowsocks-rust-vi
 Version: 25.017.46383~e8909b2
@@ -696,6 +1060,17 @@ Installed-Size: 16384
 Description: Translation for luci-app-shadowsocks-rust - Tiếng Việt (Vietnamese)
 
 Package: luci-i18n-shadowsocks-rust-zh-cn
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-zh-cn-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4231
+Description: Translation for luci-app-shadowsocks-rust - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-shadowsocks-rust-zh-cn
 Version: 25.017.46383~e8909b2
 Depends: libc, luci-app-shadowsocks-rust
 Source: /home/runner/work/packages/packages/luci/luci-app-ssrust
@@ -704,6 +1079,17 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-shadowsocks-rust - 简体中文 (Chinese Simplified)
+
+Package: luci-i18n-shadowsocks-rust-zh-tw
+Version: 24.354.13337~0fc7009
+Depends: libc, luci-app-shadowsocks-rust
+Provides: luci-i18n-shadowsocks-rust-zh-tw-any
+Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/luci/luci-app-shadowsocks-rust
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4300
+Description: Translation for luci-app-shadowsocks-rust - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-shadowsocks-rust-zh-tw
 Version: 25.017.46383~e8909b2
@@ -815,7 +1201,7 @@ License: BSD
 URL: https://www.libtorrent.org
 ABIVersion: 2.0
 Architecture: aarch64_generic
-Installed-Size: 3585953
+Installed-Size: 3610529
 Description: Rasterbar libtorrent is a C++ library that aims to be a good alternative to all the other bittorrent implementations around. It is a library and not a full featured client, although it comes with a working example client.
 
 Package: shadowsocks-rust-config
@@ -891,11 +1277,11 @@ Installed-Size: 1837618
 Description: shadowsocks-rust ssurl. for encoding/decoding SIP002 URLs.
 
 Package: vmlinux-btf
-Version: 6.12.118-r1
+Version: 6.12.122-r1
 Depends: libc
 Provides: vmlinux-btf-any
 Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/vmlinux-btf/vmlinux-btf
 Architecture: aarch64_generic
-Installed-Size: 4951738
+Installed-Size: 4959132
 Description: Supplies detached kernel BTF so CO-RE eBPF programs (dae/daed) load on kernels built without CONFIG_DEBUG_INFO_BTF. Builds a shadow kernel from the OpenWrt kernel source with BTF enabled and encodes a detached vmlinux.btf.
 

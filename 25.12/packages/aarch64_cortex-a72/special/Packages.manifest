@@ -850,7 +850,7 @@ License: BSD
 URL: https://www.libtorrent.org
 ABIVersion: 2.0
 Architecture: aarch64_cortex-a72
-Installed-Size: 3585953
+Installed-Size: 3610529
 Description: Rasterbar libtorrent is a C++ library that aims to be a good alternative to all the other bittorrent implementations around. It is a library and not a full featured client, although it comes with a working example client.
 
 Package: shadowsocks-rust-config
@@ -926,11 +926,11 @@ Installed-Size: 1837618
 Description: shadowsocks-rust ssurl. for encoding/decoding SIP002 URLs.
 
 Package: vmlinux-btf
-Version: 6.12.118-r1
+Version: 6.12.122-r1
 Depends: libc
 Provides: vmlinux-btf-any
 Source: feeds/fantasticpackages_special/feeds/fantasticpackages_special_root/packages/vmlinux-btf/vmlinux-btf
 Architecture: aarch64_cortex-a72
-Installed-Size: 3622348
+Installed-Size: 3627943
 Description: Supplies detached kernel BTF so CO-RE eBPF programs (dae/daed) load on kernels built without CONFIG_DEBUG_INFO_BTF. Builds a shadow kernel from the OpenWrt kernel source with BTF enabled and encodes a detached vmlinux.btf.
 

@@ -900,17 +900,6 @@ Installed-Size: 1250
 Description: Translation for luci-app-tinyfilemanager - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-tn-netports-ru
-Version: 24.354.13116~47097a4
-Depends: libc, luci-app-tn-netports
-Provides: luci-i18n-tn-netports-ru-any
-Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-tn-netports
-License: MIT
-Maintainer: Anya Lin <hukk1996@gmail.com>
-Architecture: all
-Installed-Size: 1444
-Description: Translation for luci-app-tn-netports - Русский (Russian)
-
-Package: luci-i18n-tn-netports-ru
 Version: 25.017.50507~bd60543
 Depends: libc, luci-app-tn-netports
 Source: /feed/luci/luci-app-tn-netports
@@ -919,17 +908,6 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-tn-netports - Русский (Russian)
-
-Package: luci-i18n-tn-netports-zh-cn
-Version: 24.354.13116~47097a4
-Depends: libc, luci-app-tn-netports
-Provides: luci-i18n-tn-netports-zh-cn-any
-Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-tn-netports
-License: MIT
-Maintainer: Anya Lin <hukk1996@gmail.com>
-Architecture: all
-Installed-Size: 1454
-Description: Translation for luci-app-tn-netports - 简体中文 (Simplified Chinese)
 
 Package: luci-i18n-tn-netports-zh-cn
 Version: 25.017.50507~bd60543
@@ -940,17 +918,6 @@ Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: all
 Installed-Size: 12288
 Description: Translation for luci-app-tn-netports - 简体中文 (Chinese Simplified)
-
-Package: luci-i18n-tn-netports-zh-tw
-Version: 24.354.13116~47097a4
-Depends: libc, luci-app-tn-netports
-Provides: luci-i18n-tn-netports-zh-tw-any
-Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-tn-netports
-License: MIT
-Maintainer: Anya Lin <hukk1996@gmail.com>
-Architecture: all
-Installed-Size: 1471
-Description: Translation for luci-app-tn-netports - 正體中文 (Traditional Chinese)
 
 Package: luci-i18n-tn-netports-zh-tw
 Version: 25.017.50507~bd60543
