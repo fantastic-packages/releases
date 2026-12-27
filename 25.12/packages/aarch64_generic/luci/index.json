@@ -25,7 +25,7 @@
     "luci-app-temp-status": "0.8.1-r1",
     "luci-app-tinyfilemanager": "2.6-r20260616",
     "luci-app-tn-netports": "2.0.6-r1",
-    "luci-app-xray": "3.7.2-r1",
+    "luci-app-xray": "3.7.3-r1",
     "luci-app-xray-geodata": "3.7.2-r1",
     "luci-app-xray-status": "3.7.2-r1",
     "luci-i18n-alwaysonline-zh-cn": "26.057.52594~b603f43",

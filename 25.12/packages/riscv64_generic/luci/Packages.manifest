@@ -260,14 +260,14 @@ Installed-Size: 62738
 Description: Network ports status LuCI application
 
 Package: luci-app-xray
-Version: 3.7.2-r1
+Version: 3.7.3-r1
 Depends: ca-bundle, dnsmasq, firewall4, kmod-nft-tproxy, libc, luci-base, xray-core
 Provides: luci-app-xray-any
 Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-xray/core
 License: MPLv2
 Maintainer: yichya <mail@yichya.dev>
 Architecture: all
-Installed-Size: 181370
+Installed-Size: 183452
 Description: LuCI Support for Xray (Client-side Rendered).
 
 Package: luci-app-xray-geodata
