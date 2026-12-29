@@ -104,6 +104,18 @@ Architecture: all
 Installed-Size: 14292
 Description: Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support
 
+Package: luci-app-dnsproxy
+Version: 26.363.13976~5020910
+Depends: dnsproxy, libc
+Provides: luci-app-dnsproxy-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-dnsproxy
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 14292
+Description: Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support
+
 Package: luci-app-fakehttp
 Version: 25.193.27915~fee47a1
 Depends: fakehttp, libc, luci-base
@@ -495,6 +507,17 @@ License: MIT
 Architecture: all
 Installed-Size: 3703
 Description: Translation for luci-app-disks-info - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-dnsproxy-ru
+Version: 26.363.13976~5020910
+Depends: libc, luci-app-dnsproxy
+Provides: luci-i18n-dnsproxy-ru-any
+Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/luci/luci-app-dnsproxy
+License: Apache-2.0
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: all
+Installed-Size: 4949
+Description: Translation for luci-app-dnsproxy - Русский (Russian)
 
 Package: luci-i18n-fchomo-zh-cn
 Version: 26.360.44355~816c2f9
