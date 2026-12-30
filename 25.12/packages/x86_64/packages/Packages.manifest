@@ -168,7 +168,7 @@ License: GPL-2.0
 URL: https://wiki.metacubex.one
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: x86_64
-Installed-Size: 55106340
+Installed-Size: 55106332
 Description: Another Mihomo Kernel.
 
 Package: natmapt
