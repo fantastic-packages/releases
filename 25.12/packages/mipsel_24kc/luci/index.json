@@ -2,8 +2,8 @@
   "version": 2,
   "architecture": "mipsel_24kc",
   "packages": {
-    "luci-app-fchomo": "26.365.21645~e8a6fc3",
-    "luci-i18n-fchomo-zh-cn": "26.365.21645~e8a6fc3",
-    "luci-i18n-fchomo-zh-tw": "26.365.21645~e8a6fc3"
+    "luci-app-fchomo": "26.365.53038~963e958",
+    "luci-i18n-fchomo-zh-cn": "26.365.53038~963e958",
+    "luci-i18n-fchomo-zh-tw": "26.365.53038~963e958"
   }
 }
