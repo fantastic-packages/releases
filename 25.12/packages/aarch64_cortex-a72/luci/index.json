@@ -2,8 +2,8 @@
   "version": 2,
   "architecture": "aarch64_cortex-a72",
   "packages": {
-    "luci-app-fchomo": "26.364.60211~48228f9",
-    "luci-i18n-fchomo-zh-cn": "26.364.60211~48228f9",
-    "luci-i18n-fchomo-zh-tw": "26.364.60211~48228f9"
+    "luci-app-fchomo": "26.365.21645~e8a6fc3",
+    "luci-i18n-fchomo-zh-cn": "26.365.21645~e8a6fc3",
+    "luci-i18n-fchomo-zh-tw": "26.365.21645~e8a6fc3"
   }
 }
