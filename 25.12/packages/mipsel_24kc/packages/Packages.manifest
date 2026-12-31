@@ -1,3 +1,15 @@
+Package: fastfetch
+Version: 2.74.0-r1
+Depends: libc
+Provides: fastfetch-any
+Source: feeds/fantasticpackages_packages/feeds/fantasticpackages_packages_root/packages/fastfetch
+License: MIT
+URL: https://github.com/fastfetch-cli/fastfetch
+Maintainer: Anya Lin <hukk1996@gmail.com>
+Architecture: mipsel_24kc
+Installed-Size: 1402523
+Description: Fastfetch is a neofetch-like tool for fetching system information and displaying it prettily.
+
 Package: mihomo
 Version: 1.19.36-r1
 Depends: libc

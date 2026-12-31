@@ -2,6 +2,7 @@
   "version": 2,
   "architecture": "mipsel_24kc",
   "packages": {
+    "fastfetch": "2.74.0-r1",
     "mihomo": "1.19.36-r1"
   }
 }
