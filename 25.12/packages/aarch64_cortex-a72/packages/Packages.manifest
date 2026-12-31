@@ -19,6 +19,6 @@ License: GPL-2.0
 URL: https://wiki.metacubex.one
 Maintainer: Anya Lin <hukk1996@gmail.com>
 Architecture: aarch64_cortex-a72
-Installed-Size: 50784272
+Installed-Size: 50784264
 Description: Another Mihomo Kernel.
 

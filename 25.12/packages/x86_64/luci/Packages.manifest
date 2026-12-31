@@ -6,7 +6,7 @@ Source: feeds/fantasticpackages_luci/feeds/fantasticpackages_luci_root/packages/
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 711791
+Installed-Size: 714643
 Description: FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
 
 Package: luci-i18n-fchomo-zh-cn
